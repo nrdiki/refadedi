@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build --turbopack --no-lint",
+    "dev": "next dev",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "deploy": "vercel --prod"
@@ -13,9 +13,9 @@
     "@supabase/supabase-js": "^2.35.0",
     "framer-motion": "^12.23.22",
     "lucide-react": "^0.544.0",
-    "next": "15.5.4",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
     "react-icons": "^5.5.0",
     "react-intersection-observer": "^9.16.0"
   },
